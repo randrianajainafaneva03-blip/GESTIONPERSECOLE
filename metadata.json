@@ -1,0 +1,6 @@
+{
+  "name": "Pers.Raombana",
+  "description": "Application professionnelle de gestion du personnel, des présences, des absences, des congés, des remplacements et des emplois du temps pour le Lycée Raombana.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
